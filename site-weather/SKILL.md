@@ -12,7 +12,7 @@ Site Weather is an Atlassian Forge app. It checks dated outdoor work items in a 
 - MCP server: `https://mcp.atlassian.com/forge/190f21c6-a34b-4186-8ec0-68c34ac6092e`
 - A site admin must first turn the tools on: Atlassian Administration → Apps → Sites → *site* → Connected apps → Site Weather → Tools → **Enable tools**.
 - Sign in when your client opens the Atlassian consent screen and pick the site. Every call runs as you, with your Jira permissions.
-- Tool names may carry an environment suffix (for example `get-weather-risks_development`). Use whichever names your client lists.
+- Tool names may carry a suffix added by the Atlassian MCP server. Use whichever names your client lists.
 
 ## Tools
 
@@ -44,7 +44,7 @@ The project must have a job site set (Jira → Project settings → Site weather
    2. Propose the first clear day it returns. If it says there is no clear slot in the next 6 days, say so and ask what the user wants; do not pick a date yourself.
    3. If the result lists blocked items a cascade would also push, show that list with each item's old and new date.
    4. Move only after the user agrees to a specific date. For a trend-only result (7+ days out), say the forecast will change and ask again before moving.
-   5. Call `reschedule-work-item` with `newDate`. If the user agreed to push blocked items, set `cascade: true` and put exactly the keys they agreed to in `onlyItems`. Never set `cascade` without `onlyItems`.
+   5. Call `reschedule-work-item` with `newDate`. If the user agreed to push blocked items, set `cascade: true` and put exactly the keys they agreed to in `onlyItems`. Never set `cascade` without `onlyItems`: the tool then moves nothing and replies with the list of items that would move, so you can ask the user.
    6. Report what the tool says moved, and anything it says it could not move or did not move.
 
 ## Limits to respect
