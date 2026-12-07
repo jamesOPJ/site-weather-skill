@@ -23,7 +23,7 @@ Site Weather is an Atlassian Forge app. It checks dated outdoor work items in a 
 | `who-to-tell` | `issueKey` | The weather result plus the assignee and the teams to warn. |
 | `reschedule-work-item` | `issueKey`, `newDate` (YYYY-MM-DD), `cascade` (true/false), `onlyItems` ("RIV-7, RIV-8") | Change the due date, comment why, and optionally push back blocked work. |
 
-The project must have a job site set (Jira → Project settings → Site weather). If a tool says it is not set, tell the user where to set it; do not guess a location.
+The project must have a job site set (Jira → Space settings → Site weather; called Project settings in older Jira). If a tool says it is not set, tell the user where to set it; do not guess a location.
 
 ## How to read results
 

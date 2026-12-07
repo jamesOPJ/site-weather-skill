@@ -4,7 +4,7 @@ An open-source [Agent Skills](https://agentskills.io) file for the **Site Weathe
 
 ## Use it
 
-1. Install the Site Weather app on your Jira site and set a job site for a project (Project settings → Site weather).
+1. Install the Site Weather app on your Jira site and set a job site for a project (Space settings → Site weather; called Project settings in older Jira).
 2. A site admin turns on the app's MCP tools: Atlassian Administration → Apps → Sites → your site → Connected apps → Site Weather → Tools → **Enable tools**.
 3. Add the remote MCP server `https://mcp.atlassian.com/forge/190f21c6-a34b-4186-8ec0-68c34ac6092e` to your agent and sign in.
 4. Copy the `site-weather/` folder into your agent's skills folder (any agent that reads `SKILL.md` skills).
