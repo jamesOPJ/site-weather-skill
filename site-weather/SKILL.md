@@ -31,6 +31,7 @@ The project must have a job site set (Jira → Space settings → Site weather; 
 - **Caution**: at least 10 of 31 runs break a stop limit, or a "prepare" limit is hit (for example cold concrete: keep the date, plan blankets). Reason lines start with `Caution:` or `Prepare:`.
 - **Clear**: no limit broken. **Unknown**: forecast data is missing for part of the shift; it is never reported as Clear.
 - **Lead time**: 1–3 days out is reliable, 4–6 days likely (check again), 7+ days a trend only. Always say which one applies.
+- Write dates exactly as the tools give them (they include the weekday). Never work out a weekday yourself; if you mention another date, give it as YYYY-MM-DD without a weekday.
 - Quote the numbers the tool returns ("29 of 31 runs bring rain"). Never invent or round them into a percentage the tool did not give, and never add your own forecast.
 - Forecast data: Open-Meteo (CC BY 4.0). Mention it when you quote forecast numbers in a written report.
 
