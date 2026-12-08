@@ -38,7 +38,7 @@ The project must have a job site set (Jira → Space settings → Site weather; 
 
 1. **"What is at risk?"** → `get-weather-risks` with the project key and the number of days the user means (this week = 7). Summarise Stop items first, then Caution, with dates and the first clear slot.
 2. **"Is this job OK?"** → `check-work-item-weather`. Give the status, the main reason, the lead-time tier and the first clear day.
-3. **"Who should know?"** → `who-to-tell`. If it says team info is unavailable (Teamwork Graph refuses lookups made by agents), name the assignee and suggest opening the work item in Jira, where the panel lists the teams.
+3. **"Who should know?"** → `who-to-tell`. It returns the assignee and the teams with their members. If it says team info is unavailable, name the assignee and suggest opening the work item in Jira, where the panel lists the teams and can @mention the people the user ticks.
 4. **Moving a job** (changes data; follow every step):
    1. Call `check-work-item-weather` first, even if you checked earlier. Things change hourly.
    2. Propose the first clear day it returns. If it says there is no clear slot in the next 6 days, say so and ask what the user wants; do not pick a date yourself.
